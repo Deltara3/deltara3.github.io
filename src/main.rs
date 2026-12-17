@@ -1,4 +1,6 @@
+mod shell;
 use dioxus::prelude::*;
+use shell::ShellMode;
 
 fn main() {
     launch(App)
@@ -6,5 +8,12 @@ fn main() {
 
 #[allow(non_snake_case)]
 pub fn App() -> Element {
-    rsx! { "Hello, world!" }
+    let shell = use_context_provider(|| Signal::new(ShellMode::detect()));
+
+    rsx! {
+        match shell() {
+            ShellMode::Dwm => rsx! { },
+            ShellMode::Springboard => rsx! { }
+        }
+    }
 }
