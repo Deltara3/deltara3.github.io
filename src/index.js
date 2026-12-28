@@ -1,3 +1,5 @@
+import "./gradtext.js";
+
 VANTA.FOG({
     el: "#background",
     mouseControls: true,

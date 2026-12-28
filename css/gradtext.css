@@ -1,0 +1,11 @@
+grad-text {
+    display: inline;
+    background-image: linear-gradient(
+        var(--deg, 90deg),
+        var(--from, #abb2bf),
+        var(--to, #abb2bf)
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
