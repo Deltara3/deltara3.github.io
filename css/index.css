@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&display=swap');
+
+body {
+    margin: 0;
+    background: #16191d;
+    color: #abb2bf;
+    font-family: 'Fira Code', monospace;
+}
+
+#background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
