@@ -1,4 +1,4 @@
-grad-text {
+ui-gradtext {
     display: inline;
     background-image: linear-gradient(
         var(--deg, 90deg),
