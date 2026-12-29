@@ -1,7 +1,7 @@
 ui-panel {
     display: inline-block;
     box-sizing: border-box;
-    padding: 6px 10px;
+    padding: 10px 10px 10px 10px;
     border-radius: var(--radius, 10px);
     background: var(--bg, rgba(16, 18, 30, 0.42));
     backdrop-filter: blur(var(--blur, 8px)) saturate(115%);
@@ -10,6 +10,6 @@ ui-panel {
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
 }
 
-ui-panel h2 {
-    margin: 0;
+.ui-panel-header {
+    margin: 0 0 10px;
 }
