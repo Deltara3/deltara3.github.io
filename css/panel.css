@@ -1,0 +1,15 @@
+ui-panel {
+    display: inline-block;
+    box-sizing: border-box;
+    padding: 6px 10px;
+    border-radius: var(--radius, 10px);
+    background: var(--bg, rgba(16, 18, 30, 0.42));
+    backdrop-filter: blur(var(--blur, 8px)) saturate(115%);
+    -webkit-backdrop-filter: blur(var(--blur, 8px)) saturate(115%);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+ui-panel h2 {
+    margin: 0;
+}
