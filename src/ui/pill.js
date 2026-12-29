@@ -1,4 +1,4 @@
-import PRESETS from './colors.json' with { type: 'json' };
+import PRESETS from '../colors.json' with { type: 'json' };
 
 class UIPill extends HTMLElement {
     static observedAttributes = ["preset", "color"];

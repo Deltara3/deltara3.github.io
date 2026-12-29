@@ -1,6 +1,6 @@
-import "./gradtext.js";
-import "./pill.js";
-import "./panel.js";
+import "./ui/gradtext.js";
+import "./ui/pill.js";
+import "./ui/panel.js";
 
 VANTA.FOG({
     el: "#background",

@@ -1,6 +1,6 @@
-@import './gradtext.css';
-@import "./pill.css";
-@import "./panel.css";
+@import './ui/gradtext.css';
+@import "./ui/pill.css";
+@import "./ui/panel.css";
 @import 'https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&display=swap';
 
 body {
