@@ -1,0 +1,33 @@
+ui-pill {
+    --color: #64748b;
+    --text: oklch(
+        from var(--color)
+        clamp(0.58, l + 0.24, 0.82)
+        calc(c * 0.8)
+        h
+    );
+    display: inline-flex;
+    align-items: center;
+    padding: 0.125rem 0.55rem;
+    border-radius: 9999px;
+    background: linear-gradient(
+        to bottom,
+        color-mix(in oklch, var(--color), white 8%),
+        color-mix(in oklch, var(--color), black 12%)
+    );
+    color: var(--text);
+    box-sizing: border-box;
+    font-size: 0.75rem;
+    font-weight: bold;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+ui-pill[light-color] {
+    --text: oklch(
+        from var(--color)
+        clamp(0.28, l - 0.24, 0.52)
+        calc(c * 0.8)
+        h
+    );
+}
